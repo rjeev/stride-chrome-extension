@@ -157,7 +157,7 @@ export const TodoWidget: React.FC<TodoWidgetProps> = ({
 
   return (
     <div ref={containerRef} className="relative">
-      {/* Bottom-Right Momentum-Style Trigger Pill */}
+      {/* Bottom-Right Todo Trigger Pill */}
       <button
         onClick={() => setOpen((v) => !v)}
         className="flex items-center gap-2 px-4 py-2 rounded-full glass-pill text-white hover:bg-white/15 transition text-sm font-medium"

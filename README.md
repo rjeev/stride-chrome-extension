@@ -1,6 +1,6 @@
 # Stride
 
-**Stride** is an open-source, privacy-first Chrome Extension (Manifest V3) inspired by [Momentum Dash](https://momentumdash.com/). It transforms every new tab into a calm, glassmorphic workspace for deep focus, ambient soundscapes, live local weather, calendar events, world clocks, and daily productivity.
+**Stride** is an open-source, privacy-first Chrome Extension (Manifest V3) that transforms every new tab into a calm, glassmorphic workspace for deep focus, ambient soundscapes, live local weather, calendar events, world clocks, and daily productivity.
 
 ---
 

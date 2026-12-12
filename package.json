@@ -2,7 +2,7 @@
   "name": "stride-extension",
   "private": true,
   "version": "1.0.0",
-  "description": "Stride — Momentum-inspired New Tab Focus, Ambient Music, Weather & Productivity Chrome Extension",
+  "description": "Stride — New Tab Focus, Ambient Music, Weather & Productivity Chrome Extension",
   "type": "module",
   "scripts": {
     "dev": "vite build --watch",

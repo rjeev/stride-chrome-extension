@@ -88,7 +88,7 @@ export const StatsStreakWidget: React.FC<StatsStreakWidgetProps> = ({
             <div>
               <h3 className="text-sm font-semibold flex items-center gap-1.5">
                 <TrendingUp className="w-4 h-4 text-teal-400" />
-                Focus Momentum
+                Focus Progress
               </h3>
               <p className="text-[11px] text-white/55">
                 Daily streak & 7-day deep work activity
