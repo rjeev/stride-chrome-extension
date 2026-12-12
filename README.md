@@ -55,7 +55,7 @@
 Make sure you have **Node.js 18+** installed:
 
 ```bash
-git clone https://github.com/<your-username>/stride-chrome-extension.git
+git clone https://github.com/rjeev/stride-chrome-extension.git
 cd stride-chrome-extension
 npm install
 npm run build
@@ -138,5 +138,4 @@ This generates the production Manifest V3 extension inside the `dist/` folder.
 
 Contributions, bug reports, and pull requests are welcome!
 
-- Remember to replace `<your-username>` in the clone command above with your GitHub username.
-- Add a `LICENSE` file (e.g., **MIT License**) before publishing publicly on GitHub.
+This project is open source and licensed under the [MIT License](LICENSE).
